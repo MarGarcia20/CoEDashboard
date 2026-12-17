@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T17:53:13",
+  "generated_at": "2026-12-17T21:58:43",
   "metrics": {
     "total": 97,
     "open_count": 24,
@@ -19,10 +19,10 @@
     "ba_avg": "10.4",
     "ba_count": 17,
     "ba_pending_total": "17 of 97",
-    "total_passed_to_it": 17,
-    "sprint_passed_count": 17,
+    "total_passed_to_it": 15,
+    "sprint_passed_count": 15,
     "admin_request_count": 0,
-    "passed_to_it_rate": "18%",
+    "passed_to_it_rate": "15%",
     "ba_to_it_cycle_avg": "28.7",
     "ba_to_it_dated_count": 6,
     "yield_substantive": 91,
@@ -55,9 +55,9 @@
     "donut_segments": [
       {
         "name": "UAT/Testing",
-        "count": 7,
-        "pct": 29.2,
-        "dasharray": 29.2,
+        "count": 5,
+        "pct": 20.8,
+        "dasharray": 20.8,
         "dashoffset": 25.0,
         "stroke_css": "var(--indigo)",
         "gradient_id": "donut-grad-0",
@@ -69,36 +69,36 @@
         "count": 5,
         "pct": 20.8,
         "dasharray": 20.8,
-        "dashoffset": -4.2,
+        "dashoffset": 4.2,
         "stroke_css": "var(--orange)",
         "gradient_id": "donut-grad-1",
         "hex_start": "#ff9f0a",
         "hex_end": "#ff375f"
       },
       {
-        "name": "In Progress",
-        "count": 3,
-        "pct": 12.5,
-        "dasharray": 12.5,
-        "dashoffset": -25.0,
+        "name": "Deployed",
+        "count": 4,
+        "pct": 16.7,
+        "dasharray": 16.7,
+        "dashoffset": -16.6,
         "stroke_css": "var(--green)",
         "gradient_id": "donut-grad-2",
         "hex_start": "#30d158",
         "hex_end": "#30d158"
       },
       {
-        "name": "Rejected",
-        "count": 2,
-        "pct": 8.3,
-        "dasharray": 8.3,
-        "dashoffset": -37.5,
+        "name": "In Progress",
+        "count": 3,
+        "pct": 12.5,
+        "dasharray": 12.5,
+        "dashoffset": -33.3,
         "stroke_css": "var(--cyan)",
         "gradient_id": "donut-grad-3",
         "hex_start": "#64d2ff",
         "hex_end": "#0a84ff"
       },
       {
-        "name": "Deployed",
+        "name": "Rejected",
         "count": 2,
         "pct": 8.3,
         "dasharray": 8.3,
@@ -333,7 +333,7 @@
       "Triage": 2,
       "IT Prioritization": 5,
       "In Progress": 3,
-      "UAT/Testing": 7,
+      "UAT/Testing": 5,
       "Awaiting Next Sprint": 2,
       "On Hold": 0
     },
@@ -416,8 +416,8 @@
       },
       {
         "name": "UAT/Testing",
-        "count": 7,
-        "delta": 2,
+        "count": 5,
+        "delta": 0,
         "baseline_label": "from last week",
         "empty_note": null,
         "color": "#30d158",
@@ -430,7 +430,7 @@
           5,
           6,
           5,
-          8
+          7
         ]
       },
       {
@@ -472,11 +472,11 @@
         ]
       }
     ],
-    "backlog_total": 19,
+    "backlog_total": 17,
     "backlog_prior": 20,
-    "backlog_delta": -1,
+    "backlog_delta": -3,
     "backlog_intakes_this_week": 0,
-    "backlog_completed_this_week": 2,
+    "backlog_completed_this_week": 4,
     "backlog_closed_this_week": 0,
     "intakes_last_week": 0,
     "completed_last_week": 2,
@@ -567,7 +567,7 @@
             5,
             6,
             5,
-            8
+            7
           ]
         },
         {
@@ -604,9 +604,9 @@
         "40.0,213.6 134.3,213.6 228.6,244.0 322.9,228.8 417.1,236.4 511.4,228.8 605.7,236.4 700.0,228.8 700.0,244.0 605.7,244.0 511.4,244.0 417.1,244.0 322.9,236.4 228.6,244.0 134.3,244.0 40.0,244.0",
         "40.0,160.4 134.3,145.2 228.6,206.0 322.9,190.8 417.1,198.4 511.4,190.8 605.7,198.4 700.0,190.8 700.0,228.8 605.7,236.4 511.4,228.8 417.1,236.4 322.9,228.8 228.6,244.0 134.3,213.6 40.0,213.6",
         "40.0,122.4 134.3,130.0 228.6,175.6 322.9,160.4 417.1,168.0 511.4,183.2 605.7,145.2 700.0,168.0 700.0,190.8 605.7,198.4 511.4,190.8 417.1,198.4 322.9,190.8 228.6,206.0 134.3,145.2 40.0,160.4",
-        "40.0,99.6 134.3,107.2 228.6,145.2 322.9,137.6 417.1,130.0 511.4,137.6 605.7,107.2 700.0,107.2 700.0,168.0 605.7,145.2 511.4,183.2 417.1,168.0 322.9,160.4 228.6,175.6 134.3,130.0 40.0,122.4",
-        "40.0,84.4 134.3,92.0 228.6,92.0 322.9,84.4 417.1,99.6 511.4,107.2 605.7,92.0 700.0,92.0 700.0,107.2 605.7,107.2 511.4,137.6 417.1,130.0 322.9,137.6 228.6,145.2 134.3,107.2 40.0,99.6",
-        "40.0,46.4 134.3,84.4 228.6,84.4 322.9,76.8 417.1,92.0 511.4,99.6 605.7,92.0 700.0,92.0 700.0,92.0 605.7,92.0 511.4,107.2 417.1,99.6 322.9,84.4 228.6,92.0 134.3,92.0 40.0,84.4"
+        "40.0,99.6 134.3,107.2 228.6,145.2 322.9,137.6 417.1,130.0 511.4,137.6 605.7,107.2 700.0,114.8 700.0,168.0 605.7,145.2 511.4,183.2 417.1,168.0 322.9,160.4 228.6,175.6 134.3,130.0 40.0,122.4",
+        "40.0,84.4 134.3,92.0 228.6,92.0 322.9,84.4 417.1,99.6 511.4,107.2 605.7,92.0 700.0,99.6 700.0,114.8 605.7,107.2 511.4,137.6 417.1,130.0 322.9,137.6 228.6,145.2 134.3,107.2 40.0,99.6",
+        "40.0,46.4 134.3,84.4 228.6,84.4 322.9,76.8 417.1,92.0 511.4,99.6 605.7,92.0 700.0,99.6 700.0,99.6 605.7,92.0 511.4,107.2 417.1,99.6 322.9,84.4 228.6,92.0 134.3,92.0 40.0,84.4"
       ],
       "y_max": 30,
       "x_labels": [
@@ -692,10 +692,10 @@
         "stuck": 0
       },
       "UAT/Testing": {
-        "count": 7,
+        "count": 5,
         "oldest": 21,
-        "avg": 10.9,
-        "stuck": 3
+        "avg": 10.8,
+        "stuck": 2
       },
       "Awaiting Next Sprint": {
         "count": 2,
@@ -729,23 +729,23 @@
       {
         "period_start": "2026-12-14",
         "label": "W51\u2013W52",
-        "count": 2
+        "count": 4
       }
     ],
-    "throughput_avg": 4.0,
+    "throughput_avg": 4.5,
     "intake_avg_biweekly": 2.0,
     "pace": {
       "state": "on_pace",
       "label": "On pace",
-      "ratio": 2.0,
-      "net_per_period": -2.0,
-      "net_per_month": -4.3,
+      "ratio": 2.25,
+      "net_per_period": -2.5,
+      "net_per_month": -5.4,
       "intake_avg": 2.0,
-      "throughput_avg": 4.0
+      "throughput_avg": 4.5
     },
     "oldest_open_days": 50,
     "oldest_open_stage": "Awaiting Next Sprint",
-    "stuck_total": 8,
+    "stuck_total": 7,
     "it_cycle": {
       "build": {
         "avg": 9.9,
@@ -757,7 +757,7 @@
       "testing": {
         "avg": 9.9,
         "median": 8.0,
-        "count": 50,
+        "count": 52,
         "min": 0,
         "max": 51
       },
