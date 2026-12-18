@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T17:39:56",
+  "generated_at": "2026-12-18T21:53:14",
   "metrics": {
     "total": 97,
     "open_count": 24,
@@ -55,9 +55,9 @@
     "donut_segments": [
       {
         "name": "UAT/Testing",
-        "count": 5,
-        "pct": 20.8,
-        "dasharray": 20.8,
+        "count": 6,
+        "pct": 25.0,
+        "dasharray": 25.0,
         "dashoffset": 25.0,
         "stroke_css": "var(--indigo)",
         "gradient_id": "donut-grad-0",
@@ -69,7 +69,7 @@
         "count": 5,
         "pct": 20.8,
         "dasharray": 20.8,
-        "dashoffset": 4.2,
+        "dashoffset": 0.0,
         "stroke_css": "var(--orange)",
         "gradient_id": "donut-grad-1",
         "hex_start": "#ff9f0a",
@@ -80,25 +80,25 @@
         "count": 4,
         "pct": 16.7,
         "dasharray": 16.7,
-        "dashoffset": -16.6,
+        "dashoffset": -20.8,
         "stroke_css": "var(--green)",
         "gradient_id": "donut-grad-2",
         "hex_start": "#30d158",
         "hex_end": "#30d158"
       },
       {
-        "name": "In Progress",
-        "count": 3,
-        "pct": 12.5,
-        "dasharray": 12.5,
-        "dashoffset": -33.3,
+        "name": "Rejected",
+        "count": 2,
+        "pct": 8.3,
+        "dasharray": 8.3,
+        "dashoffset": -37.5,
         "stroke_css": "var(--cyan)",
         "gradient_id": "donut-grad-3",
         "hex_start": "#64d2ff",
         "hex_end": "#0a84ff"
       },
       {
-        "name": "Rejected",
+        "name": "Awaiting Next Sprint",
         "count": 2,
         "pct": 8.3,
         "dasharray": 8.3,
@@ -109,7 +109,7 @@
         "hex_end": "#5e5ce6"
       },
       {
-        "name": "Awaiting Next Sprint",
+        "name": "In Progress",
         "count": 2,
         "pct": 8.3,
         "dasharray": 8.3,
@@ -332,8 +332,8 @@
       "New Request": 0,
       "Triage": 2,
       "IT Prioritization": 5,
-      "In Progress": 3,
-      "UAT/Testing": 5,
+      "In Progress": 2,
+      "UAT/Testing": 6,
       "Awaiting Next Sprint": 2,
       "On Hold": 0
     },
@@ -397,8 +397,8 @@
       },
       {
         "name": "In Progress",
-        "count": 3,
-        "delta": -4,
+        "count": 2,
+        "delta": -5,
         "baseline_label": "from last week",
         "empty_note": null,
         "color": "#e87a3a",
@@ -416,8 +416,8 @@
       },
       {
         "name": "UAT/Testing",
-        "count": 5,
-        "delta": 0,
+        "count": 6,
+        "delta": 1,
         "baseline_label": "from last week",
         "empty_note": null,
         "color": "#30d158",
@@ -686,15 +686,15 @@
         "stuck": 3
       },
       "In Progress": {
-        "count": 3,
+        "count": 2,
         "oldest": 11,
         "avg": 11.0,
         "stuck": 0
       },
       "UAT/Testing": {
-        "count": 5,
+        "count": 6,
         "oldest": 22,
-        "avg": 11.8,
+        "avg": 10.0,
         "stuck": 2
       },
       "Awaiting Next Sprint": {
@@ -749,8 +749,8 @@
     "it_cycle": {
       "build": {
         "avg": 9.9,
-        "median": 8,
-        "count": 57,
+        "median": 8.0,
+        "count": 58,
         "min": 0,
         "max": 71
       },
